@@ -77,10 +77,10 @@ Do not upload real student names, identification numbers, or other private stude
 Add the dataset source and its licence here if the dataset is public. If you created or modified the dataset, describe that accurately.
 
 ## Author
-- Name: [Add your name]
-- Class: [Add class]
-- GitHub username: [Add GitHub username]
-- Repository: [Paste repository URL]
+- Name: INEZA Kerenie
+- Class: L5SOD A
+- GitHub username: Kerenie-cmd
+- Repository: https://github.com/Kerenie-cmd/Student-Performance-Prediction.git
 
 ## References
 - Pandas documentation: https://pandas.pydata.org/docs/
@@ -91,5 +91,3 @@ Add the dataset source and its licence here if the dataset is public. If you cre
 ## AI use note
 AI tools were used for learning support, explaining concepts and troubleshooting. The student should review the notebook and report, rewrite explanations in their own words, and be ready to explain every part of the work, following the teacher's academic-integrity rules.
 
-## Git history
-Add the actual six scheduled push dates and commit summaries here as they occur. Do not invent dates or commits.
