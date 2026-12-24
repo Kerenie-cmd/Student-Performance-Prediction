@@ -1,0 +1,526 @@
+Student_ID,Hours_Studied,Attendance,Previous_Scores,Sleep_Hours,Tutoring_Sessions,Physical_Activity,Parental_Involvement,Access_to_Resources,Motivation_Level,Internet_Access,Extracurricular_Activities,Family_Income,Teacher_Quality,School_Type,Peer_Influence,Learning_Disabilities,Parental_Education_Level,Distance_from_Home,Gender,Exam_Score,Performance
+STU1310,14,87,55,,2,1,Medium,Medium,High,Yes,No,Low,Medium,Public,Neutral,No,College,Near,Female,90.0,High
+STU1390,32,98,59,4.6,0,3,Low,High,Medium,No,Yes,Medium,Medium,Public,Neutral,No,High School,Near,Female,94.0,High
+STU1006,12,62,77,5.3,0,0,Medium,High,Low,Yes,No,Low,Medium,Private,Negative,No,High School,Moderate,Female,86.0,High
+STU1184,34,84,96,5.2,0,4,Low,High,High,Yes,No,Medium,Medium,Public,Neutral,No,High School,Far,Male,100.0,High
+STU1078,25,80,96,8.3,6,3,Medium,High,Low,Yes,Yes,Medium,Medium,Public,Negative,No,High School,Moderate,Female,100.0,High
+STU1407,36,84,59,6.6,5,0,Low,Medium,High,Yes,Yes,Low,High,Private,Neutral,No,High School,Moderate,Male,98.0,High
+STU1026,16,57,73,8.7,1,2,Medium,Medium,Medium,Yes,Yes,Low,Medium,Public,Neutral,No,,Moderate,Female,86.0,High
+STU1487,24,81,49,9.4,6,4,High,High,Medium,Yes,Yes,Medium,,Public,Negative,No,High School,Near,Female ,92.0,High
+STU1117,5,88,73,,3,5,High,High,Medium,Yes,No,Medium,Medium,Public,Positive,No,College,Near,Female,86.0,High
+STU1137,26,75,,10.0,6,3,High,Medium,High,No,No,Low,High,Public,Neutral,No,High School,Near,Female,90.0,High
+STU1010,25,71,56,6.5,2,4,High,Low,High,Yes,Yes,Medium,High,Private,Positive,No,College,,Female,89.0,High
+STU1453,14,83,60,5.5,1,0,High,Medium,High,Yes,No,High,Medium,Public,Positive,No,High School,Moderate,Female,86.0,High
+STU1075,25,62,68,8.0,5,2,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,High School,Near,Female,94.0,High
+STU1439,11,93,99,8.3,5,2,High,High,Medium,Yes,Yes,,Medium,Public,Neutral,No,College,Near,Male,96.0,High
+STU1479,22,99,100,7.6,3,2,High,Low,Low,Yes,No,High,Medium,Public,Positive,Yes,College,Moderate,Male,100.0,High
+STU1140,28,100,99,5.0,1,0,high,High,Medium,Yes,Yes,Medium,Low,Public,Negative,No,College,Near,female,100.0,High
+STU1002,9,83,,9.9,1,2,Low,High,High, Yes,No,Low,High,Public,Negative,No,College,Far,Female,81.0,High
+STU1155,3,57%,51,,1,1,Medium,Medium,Medium,Yes,Yes,Low,High,Public,Negative,No,High School,Near,Female,76.0,Medium
+STU1376,13,74,52,9.7,2,0,High,High,Medium,YES,Yes,Low,Low,Public,Positive,No,Postgraduate,Near,Male,84.0,High
+STU1131,29,91,93,,3,0,Medium,High,Medium,Yes,Yes,High,High,Public,Positive,Yes,College,Near,Female,100.0,
+STU1339,31,56,46,4.7,4,1,Medium,Low,Low,Yes,Yes,Medium,Medium,Public,Negative,No,High School,Near,Female,83.0,High
+STU1280,25,76,71,6.6,3,1,Low,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,High School,Near,Female,89.0,High
+STU1291,26,95,89,7.8,3,5,Low,Medium,High,Yes,Yes,Low,,Private,Positive,No,College,Moderate,female,100.0,High
+STU1281,30,80,75,8.4,3,3,Medium,Medium,Low,Yes,Yes,High,Medium,Public,Neutral,No,High School,,Female,100.0,High
+STU1333,34,65,61,6.8,0,1,High,Low,Low,Yes,No,Medium,High,Private,Neutral,No,Postgraduate,Near,Male,93.0,High
+STU1287,24,79,89,7.6,6,0,Medium,High,Medium,Yes,No,Medium,,Public,Neutral,No,College,Near,Female,98.0,High
+STU1250,8,89,,9.2,1,5,Medium,Medium,Medium,Yes,No,Medium,Medium,Public,Neutral,No,College,Moderate,Male,97.0,High
+STU1464,37,64,57,5.1,1,5,Low,Medium,High,Yes,Yes,Low,,Public,Neutral,No,Postgraduate,Moderate,Female,94.0,High
+STU1436,26,68,87,7.6,3,4,LOW,Medium,Medium,Yes,Yes,Low,Medium,Private,Positive,No,High School,Near,Female,99.0,High
+STU1139,2,63,73,6.7,4,2,High,Medium,Low,Yes,Yes,High,Low,PUBLIC,Positive,No,,Near,Female,84.0,High
+STU1472,32,69,96,9.8,0,2,High,Medium,Medium,Yes,No,Medium,Medium,Private,Positive,No,High School,Moderate,Male,100.0,High
+STU1055,11,74,97,6.5,0,0,Medium,Medium,Low,No,Y,Medium,Medium,Public,Positive,No,High School,Near,Female,93.0,High
+STU1374,31,94,68,8.2,4,2,Medium,Medium,Low,Yes,Yes,High,Medium,Private,Positive,No,High School,Near,Female,98.0,High
+STU1338,33,92,70,,6,0,High,High,Low,Yes,Yes,Low,Medium,Public,Positive,No,High School,Moderate,Male,100.0,Excellent
+STU1030,,74,66,9.3,4,5,Low,High,Medium,No,No,Medium,Medium,Public,Positive,No,Postgraduate,Near,Male,87.0,High
+STU1073,8,78,95,9.3,1,2,Low,Low,Medium,Yes,No,Medium,High,Private,Neutral,Yes,High School,Far,Male,94.0,High
+STU1332,38,82,87,8.0,3,0,Medium,Medium,High,Yes,Yes,,Medium,Private,Negative,No,Postgraduate,Moderate,Male,100.0,High
+STU1068,26,86,78,8.9,1,1,High,Medium,High,No,No,Low,High,Public,Negative,No,Postgraduate,Moderate,Female,98.0,High
+STU1009,37,76,87,4.5,6,4,Medium,Medium,Low,Yes,No,Medium,Medium,Private,Neutral,No,College,Moderate,Female,100.0,High
+STU1079,12,62,50,9.0,3,4,Low,High,Medium,Yes,No,High,Medium,Public,Negative,No,Postgraduate,,MALE,82.0,High
+STU1101,36,64,84,5.6,5,4,Medium,Medium,Medium,No,No,Low,High,Public,Negative,No,College,Far,Female,95.0,High
+STU1104,4,59,45,8.7,3,4,High,High,High,Yes,Yes,Low,Low,Private,Neutral,No,College,Near,Female,74.0,Medium
+STU1277,7,93,86,4.2,0,0,High,Medium,Medium,Yes,No,Medium,High,Public,Positive,No,Postgraduate,Moderate,Male,88.0,High
+STU1132,29,91,94,6.9,1,0,Medium,Low,Medium,Yes,No,High,High,Public,Positive,No,High School,Moderate,Male,100.0,high
+STU1438,37,94,70,8.9,3,5,Medium,Medium,Low,Yes,Yes,Low,Medium,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1325,24,91,77,5.5,1,5,High,Medium,Medium,Yes,Yes,Medium,,Private,Neutral,No,High School,Near,Female,96.0,High
+STU1072,26,66%,88,,4,2,Low,Medium,High,Yes,Yes,Low,Low,Private,Positive,No,,Far,Male,95.0,High
+STU1228,9,60,66,4.2,3,0,High,Medium,Low, Yes,Yes,Low,,Public,Neutral,No,High School,Moderate,Male,75.0,
+STU1357,33,68,88,9.2,4,3,Medium,Medium,High,Yes,No,Low,Medium,Public,Positive,No,Postgraduate,Near,Female,99.0,High
+STU1077,9,115,51,9.2,1,1,Medium,Medium,High,Yes,Yes,Low,High,Private,Positive,No,High School,Moderate,Female,84.0,High
+STU1386,11,89,69,5.3,4,5,low,Low,Medium,Yes,No,Low,Medium,Private,Positive,Yes,Postgraduate,Moderate,Male,88.0,High
+STU1090,13,67,65,,1,4,Low,Medium,Medium,Yes,Yes,Low,Medium,Private,Negative,No,High School,Moderate,Male,87.0,High
+STU1432,5,79,89,6.3,6,1,Medium,Medium,Medium,No,No,Low,Low,Public,Neutral,No,College,Far,Male,93.0,High
+STU1205,24,70,46,9.9,5,3,High,Medium,Medium,No,Yes,Medium,Medium,Public,Neutral,No,Postgraduate,Far,Male,84.0,High
+STU1218,10,83,49,6.4,4,2,Medium,Low,Medium,Yes,Yes,Low,Medium,Public,Positive,No,High School,Near,Male,80.0,High
+STU1210,17,58,150,7.4,4,3,Medium,Medium,High,Yes,No,Medium,Low,Public,Neutral,No,College,Near,Female,86.0,High
+STU1124,14,71,58,9.8,5,5,Medium,High,High,Yes,Yes,High,Low,Public,Positive,No,College,Near,Female,86.0,High
+STU1180,,92,90,4.7,2,1,Low,High,Medium,Yes,Yes,Low,High,Public,Neutral,No,College,Moderate,Female,92.0,High
+STU1462,14,64%,74,6.5,6,3,Low,High,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,College,Far,Female,86.0,High
+STU1349,38,58,86,7.0,1,4,High,High,High,Yes,No,Low,Medium,public,Neutral,No,High School,Near,Female,100.0,High
+STU1336,5,60,78,7.5,3,2,Medium,High,High,Yes,Yes,Medium,Low,Public,Neutral,No,High School,Near,M,83.0,High
+STU1234,36,100,,8.3,1,1,Low,Medium,Medium,Yes,Yes,Low,,Public,Positive,No,College,Near,Female,100.0,High
+STU1318,13,84,99,5.4,1,5,Medium,Low,High,Yes,Yes,Low,Medium,PUBLIC,Positive,No,College,Moderate,Male,98.0,High
+STU1380,22,71,67,9.2,5,3,Medium,Medium,Low,Yes,Yes,Medium,Low,Public,Neutral,No,Postgraduate,Near,Male,92.0,High
+STU1070,,62,61,8.1,5,0,Low,High,High,Yes,Yes,Low,Medium,Public,Neutral,No,High School,,Male,87.0,High
+STU1398,25,55,60,7.4,4,4,Medium,High,High,Yes,N,Medium,High,Public,Positive,No,College,Near,Female,87.0,High
+STU1148,34,88,78,9.7,2,3,Medium,Medium,Medium,Yes,N,High,High,Public,Negative,No,Postgraduate,Near,Male,100.0,High
+STU1084,34,90,73,5.0,1,2,Medium,Low,Medium,Yes,Yes,High,Medium,Public,Negative,No,High School,Near,Male,95.0,High
+STU1063,22,70,82,4.5,4,3,Low,High,High,Yes,Yes,High,High,Private,Positive,No,College,Near,Male,92.0,High
+STU1361,6,90,78,,0,5,Medium,High,Medium,Yes,Yes,Low,Medium,Public,Neutral,No,College,Moderate,Female,,High
+STU1089,9,,94,4.8,3,5,High,High,Medium,Yes,N,Medium,Low,Private,Neutral,No,College,Far,Female,90.0,HIGH
+STU1245,34,71,46,8.4,2,3,Low,Medium,Medium,No,No,High,Medium,Private,Neutral,No,College,Near,Female,89.0,High
+STU1177,25,69,58,7.7,5,1,Medium,High,High,Yes,Yes,High,High,Private,Neutral,No,College,Far,Male,85.0,High
+STU1033,5,95,45,5.0,0,4,Low,Medium,Medium,No,Yes,High,Low,Public,Positive,No,Postgraduate,Moderate,Male,81.0,High
+STU1076,2,82,69,9.1,5,4,High,High,Medium,Yes,Yes,High,,Public,Negative,No,High School,Moderate,Male,88.0,High
+STU1082,36,91,77,7.7,0,1,High,High,Medium,Yes,Yes,Low,High,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1000,30,56,56,4.3,2,5,Medium,High,Low,Yes,No,Low,Medium,Private,Positive,No,,Moderate,F,81.0,High
+STU1011,4 hrs,61,,9.3,3,1,Medium,High,Medium,Yes,Yes,Medium,High,Public,Negative,No,Postgraduate,Near,Female,88.0,High
+STU1247,22,90,69,4.4,2,1,High,Medium,High,Yes,No,Low,Medium,Private,Negative,No,High School,Far,Female,91.0,High
+STU1022,26,64,75,5.4,1,2,High,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,High School,Near,Male,94.0,High
+STU1253,34,68,90,6.0,1,1,HIGH,Low,Medium,Yes,No,High,Low,Public,Positive,No,Postgraduate,Near,Male,98.0,High
+STU1426,30,86,61,6.3,3,5,Low,High,Medium,No,Yes,Low,Medium,Public,Neutral,No,High School,Near,Female,98.0,High
+STU1225,34,96,88,4.6,3,4,Low,Medium,Low,Yes,Yes,Medium,Low,Public,Negative,No,Postgraduate,,Male,99.0,High
+STU1076,2,82,69,9.1,5,4,High,High,Medium,Yes,Yes,High,,Public,Negative,No,High School,Moderate,Male,88.0,High
+STU1158,18,98,45,9.4,2,3,Medium,Medium,Low,Yes,No,High,Medium,Public,Positive,No,College,Far,Female,96.0,High
+STU1452,13,90,77,6.9,2,1,Medium,High,Low,No,No,Medium,Medium,Private,Neutral,No,High School,Near,Female,90.0,High
+STU1018,22,73,52,9.7,4,2,High,Medium,Low,Yes,No,High,High,Public,Neutral,No,High School,,Female,120,High
+STU1182,12,78,60,8.1,3,4,High,Medium,Low,Yes,YES,High,Medium,Public,Neutral,No,High School,Near,Male,83.0,High
+STU1335,6,69,87,8.8,0,5,High,Medium,Medium,Yes,No,Low,High,Public,Neutral,No,College,Near,Female,84.0,High
+STU1015,31,90,49,5.0,0,3,High,Medium,Medium,Yes,Yes,Medium,Medium,Private ,Negative,No,College,Near,Female,90.0,High
+STU1386,11,89,69,5.3,4,5,low,Low,Medium,Yes,No,Low,Medium,Private,Positive,Yes,Postgraduate,Moderate,Male,88.0,High
+STU1039,21,79,80,5.3,3,2,High,Medium,Low,Y,No,Medium,Medium,Public,Neutral,No,College,Moderate,Female,97.0,High
+STU1485,6,80,83,6.5,1,2,Low,High,High,No,Yes,Low,High,Public,Neutral,Yes,Postgraduate,Far,Female,90.0,High
+STU1046,37,99,84,5.6,3,0,High,Medium,Medium,No,No,Low,Low,Public,Positive,No,College,Near,Female,100.0,High
+STU1093,24,67,61,8.9,4,5,high,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,College,Near,Male,89.0,High
+STU1167,20,68,47,5.1,3,5,High,Medium,Medium,Yes,Yes,Medium,N/A,Private,Negative,Yes,,Moderate,Male,82.0,High
+STU1209,8,62,64,8.2,5,0,Low,Medium,Medium,Yes,No,High,High,private,Neutral,No,High School,Near,Female,84.0,High
+STU1370,30,64,93,8.0,1,4,Medium,Medium,Medium,Yes,Yes,High,Medium,Public,Neutral,No,High School,Near,Female,99.0,High
+STU1377,17,55,75,8.1,6,3,Medium,Medium,High,YES,No,High,Medium,Public,Neutral,No,High School,Moderate,Female,84.0,HIGH
+STU1289,4,64,51,5.3,6,5,Medium,High,High,Yes,Yes,Low,Low,Public,Neutral,No,High School,Moderate,Male,72.0,Medium
+STU1468,10,85,76,8.3,2,3,Medium,Medium,Medium,Yes,Yes,Low,Low,Public,Neutral,No,High School,Moderate,Female,95.0,High
+STU1412,4,73,92,5.9,2,3,Medium,High,Low,Yes,No,Medium,Medium,Public,Positive,Yes,High School,Near,Female,84.0,High
+STU1302,18 hrs,95,97,5.5,4,1,Medium,High,Low,Yes,Yes,High,Medium,Private,Positive,No,High School,Moderate,Male,97.0,High
+STU1431,8,87,88,6.0,1,2,High,High,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Moderate,Male,89.0,High
+STU1153,25,80,76,,1,2,High,Medium,Medium,Yes,Yes,Medium,Medium,Public,Negative,No,High School,Moderate,Female,98.0,High
+STU1220,20,73,82,7.4,4,5,Low,High,Medium,Yes,No,Low,Medium,Private,Positive,No,High School,,Female,95.0,High
+STU1069,30,70,,6.1,2,4,Medium,Medium,Medium,Yes,No,High,High,Public,Negative,No,College,Near,Male,93.0,High
+STU1362,23,67%,56,4.8,0,1,Medium,Medium,High,Yes,Yes,Medium,High,Public,Positive,No,Postgraduate,Far,Male,84.0,High
+STU1483,15,90,74,5.3,4,5,Medium,Medium,High,Yes,No,Low,Medium,Public,Negative,No,Postgraduate,Moderate,Female,92.0,High
+STU1173,5,92,78,7.8,4,4,Low,High,Medium,No,No,Medium,Medium,private,Neutral,No,High School,Near,Male,92.0,High
+STU1352,10,87,79,9.9,4,3,High,High,High,Yes,Yes,Low,Low,Public,Positive,No,High School,Far,Male,94.0,High
+STU1231,21,95,61,7.2,6,2,Medium,Medium,Medium,Yes,No,Medium,High,Public,Positive,No,High School,Far,Female,91.0,Excellent
+STU1211,27,94,86,4.1,3,4,High,Medium,High,Yes,No,Low,Medium,Private,Neutral,No,High School,Moderate,Male,100.0,High
+STU1192,20,64,62,4.1,1,1,High,Medium,Medium,Yes,Yes,Medium,Low,Private,Neutral,No,,,Male,86.0,High
+STU1446,19,69,48,5.5,6,1,Medium,Medium,High,Yes,No,Medium,Medium,Public,Neutral,No,High School,Moderate,Male,87.0,High
+STU1324,33,94,100,6.6,1,3,Medium,High,High,No,Yes,Low,,Private,Negative,No,College,unknown,Female,100.0,High
+STU1222,4,59,53,8.8,3,5,Medium,Low,High,Yes,YES,High,Medium,Private,Positive,Yes,College,Near,Female,78.0,Medium
+STU1154,13,88,94,6.4,3,0,Medium,Medium,Medium,Yes,Yes,High,High,Public,Negative,No,High School,Moderate,Male,95.0,high
+STU1422,24,62,79,7.6,5,0,High,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,Postgraduate,Near,M,88.0,High
+STU1176,39,84,68,9.5,1,2,High,Medium,Medium,Yes,No,Medium,Low,Public,Neutral,No,Postgraduate,Near,Male,100.0,High
+STU1360,17,65,82,6.9,0,0,Medium,Medium,Low,Yes,Yes,High,Low,Public,Positive,No,College,Near,Male,87.0,High
+STU1415,11,58,67,8.2,3,5,High,Medium,Medium,Yes,No,High,Low,Public,Positive,No,Postgraduate,Far,Female,81.0,High
+STU1204,26,77,62,5.5,6,3,High,Medium,Medium,Yes,Yes,Low,Medium, Pubic ,Neutral,No,College,Near,Female,93.0,High
+STU1340,36,69,97,5.6,3,3,High,High,Low,Yes,Yes,High,Medium,Private,Positive,No,High School,Moderate,Female,100.0,High
+STU1278,36,71,66,9.2,4,4,High,Medium,High,Yes,Yes,Medium,Low,Public,Negative,No,College,Far,Male,97.0,High
+STU1455,26,87,86,5.8,4,1,Medium,High,Medium,Yes,Yes,Medium,High,Public,Positive,No,College,Near,Female,100.0,High
+STU1364,4,57,81,5.8,0,3,Low,Medium,Medium,Yes,No,Medium,Medium,Private,Positive,No,High School,Moderate,Male,82.0,High
+STU1086,29,71,66,9.2,5,4,high,Medium,Low,No,No,High,Low,Public,Neutral,No,High School,Moderate,Female,97.0,High
+STU1215,6,,99,6.1,5,5,Medium,High,Medium,Yes,No,Medium,High,Public,Neutral,No,College,,Female,97.0,high
+STU1195,20,78,51,6.9,1,1,Low,High,High,Yes,Yes,Medium,Medium,Public,Neutral,Yes,High School,Moderate,Male,79.0,Medium
+STU1406,13,68,58,8.8,6,4,Medium,Medium,High,Yes,No,Low,High,Public,Positive,No,High School,Near,Male,79.0,Medium
+STU1019,34,98,86,7.9,0,3,HIGH,Medium,Medium,Yes,No,Medium,High,Public,Neutral,No,Postgraduate,Near,Female,100.0,High
+STU1348,27,80,84,5.9,3,2,High,Medium,Medium,Yes,Yes,Low,Medium,PUBLIC,Neutral,No,Postgraduate,Near,Female,95.0,high
+STU1056,37,72,70,6.2,6,3,Medium,Medium,Medium,Yes,No,Low,High,Public,Positive,No,College,Near,Male,95.0,High
+STU1371,15,98,91,6.7,1,2,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,College,Near,Female,98.0,high
+STU1347,,60,87,9.6,3,2,Low,Low,Medium,Yes,No,Medium,Medium,private,Positive,No,Postgraduate,Moderate,Male,100.0,High
+STU1478,26,66,60,9.7,4,0,High,High,High,Yes,No,Low,Medium,Public,Neutral,No,,Far,Male,89.0,High
+STU1248,21,55,83,5.5,4,1,HIGH,Medium,Medium,Yes,Yes,Medium,High,Public,Negative,No,High School,Far,Female,94.0,HIGH
+STU1025,17,93,95,5.1,4,0,Medium,Medium,Medium,Yes,No,Medium,Low,Public,Positive,No,High School,Near,Male,98.0,High
+STU1451,38,81,62,4.6,3,3,Medium,Medium,Medium,Yes,No,Low,High,Private,Neutral,No,High School,Near,Female,100.0,High
+STU1042,9,,45,7.6,1,2,High,Medium,Low,No,No,Medium,Medium,Public,Neutral,No,High School,Near,Female,-10,High
+STU1473,20,,73,6.9,1,3,High,Medium,Medium,Yes,No,Low,Medium,Private,Neutral,No,High School,Far,Male,94.0,High
+STU1261,28,80,55,10.0,6,2,High,Low,Medium,No,Yes,Low,Medium,Public,Positive,Yes,College,Near,Female,92.0,HIGH
+STU1172,33,88,52,8.6,1,2,Medium,Medium,Medium,No,YES,High,Low,Private,Neutral,No,High School,Moderate,Female,96.0,High
+STU1290,19,57,54,7.7,4,5,Medium,Low,Medium,Yes,No,Medium,High,Public,Neutral,No,High School,Moderate,Female,81.0,High
+STU1126,8,85,91,8.5,6,3,Low,Medium,Medium,No,No,Low,High,Private,Neutral,No,College,Moderate,Female,92.0,High
+STU1342,14,62,53,7.2,4,5,Low,Medium,Medium,Yes,Yes,Low,High,Public,Positive,No,High School,Moderate,Female,84.0,High
+STU1031,10,82,55,9.6,6,3,Low,Medium,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Near,Female,83.0,High
+STU1113,27,76,74,9.6,2,3,Low,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,College,Near,Male,95.0,High
+STU1229,37,55,88,9.6h,3,4,Medium,High,Low,Yes,No,Low,High,Private,Positive,No,College,Near,Female,99.0,High
+STU1227,12,75,96,8.2,3,3,Medium,High,Medium,No,Yes,High,Low,Public,Neutral,No,High School,Near,Female,94.0,High
+STU1429,27,77,68,6.9,0,3,Medium,Low,High,No,No,Low,Medium,Public,Positive,No,High School,,Female,92.0,High
+STU1057,15,95,85,5.6,3,3,Medium,High,Medium,Y,Yes,Medium,Medium,Public,Positive,No,College,Near,F,96.0,High
+STU1381,37,63,81,7.4,0,2,Low,Medium,Low,No,Yes,Low,Low,Private,Neutral,No,College,Moderate,Male,100.0,High
+STU1024,29,73,98,5.3,6,4,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,College,Near,Male,100.0,High
+STU1017,3,85,81,5.4,4,1,High,Medium,Medium,No,No,High,Medium,Private ,Positive,No,College,Near,Male,89.0,High
+STU1265,31,77,86,8.1,4,3,High,Low,Medium,Yes,No,Medium,Medium,Public,Positive,No,,Far,female,99.0,High
+STU1066,25,66,62,6.9,4,5,Medium,Medium,Medium,No,Yes,Low,Low,Public,Negative,No,Postgraduate,Far,Male,94.0,High
+STU1314,2,60,84,8.6,6,4,High,High,Medium,Yes,No,High,High,Public,Neutral,No,High School,Near,Female,85.0,High
+STU1467,13,67,76,7.2,0,0,High,Medium,Low,No,No,Medium,Medium,Private,Positive,No,College,Near,Male,87.0,High
+STU1094,25,100,,9.0,4,3,Medium,Medium,Low,Yes,Yes,Medium,,Public,Neutral,No,Postgraduate,Near,Female,92.0,High
+STU1456,36,91,88,8.8,4,1,Medium,High,High,No,No,Low,Medium,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1354,2,66%,94,,4,3,Medium,Low,High,Yes,Yes,Low,Medium,Public,Negative,No,Postgraduate,Moderate,Male,85.0,High
+STU1023,28,80,53,5.1,2,4,Medium,Medium,Medium,Yes,Yes,High,Medium,Public,Negative,No,Postgraduate,Moderate,Female,93.0,High
+STU1249,9,,53,5.0,2,3,Med,Medium,Medium,Yes,No,Low,Medium,Public,Neutral,No,Postgraduate,Near,Male,76.0,Medium
+STU1272,36,69,69,8.5,3,3,Medium,Medium,High,Yes,Yes,Medium,,Public,Negative,Yes,High School,Far,Female,96.0,High
+STU1058,32,68,79,,4,5,Medium,Medium,Medium,No,Yes,Low,High,Public,Positive,Yes,High School,Far,Male,100.0,High
+STU1005,,73,69,8.1,4,2,Medium,Medium,Medium,Yes,No,Low,Medium,Private,Positive,No,High School,Near,Female,105,High
+STU1116,33,87,89,5.8,3,0,Medium,Medium,Medium,Yes,No,Low,,Public,Positive,Yes,College,Near,Male,100.0,High
+STU1045,18,86,95,9.3,5,2,Medium,Medium,Medium,Yes,No,Low,High,Public,Positive,No,High School,Moderate,Female,97.0,
+STU1499,28,97,81,5.0,5,1,Medium,High,Medium,Yes,Yes,Medium,Medium,Public,Neutral,Yes,College,Near,Female,96.0,High
+STU1394,2,88,70,9.9,0,4,High,Medium,Low,Yes,Yes,Low,High,Public,Neutral,No,College,Near,Male,86.0,High
+STU1016,39,60,100,9.9,5,2,Low,Low,Medium,Yes,Yes,High,Medium,Public,Neutral,No,High School,Near,Female,100.0,High
+STU1489,12,74,74,5.4,0,5,Medium,Medium,Low,Yes,Yes,Medium,Medium,Private,Positive,No,Postgraduate,Far,Female,84.0,High
+STU1375,6,56,63,9.0,3,5,Medium,Medium,Medium,Yes,Yes,High,High, Pubic ,Negative,No,High School,Near,Male,81.0,High
+STU1003,22,91,84,6.6,0,5,Low,High,Medium,Yes,Yes,Low,High,Private,Positive,No,Postgraduate,Moderate,Male,100.0,High
+STU1488,30,59,45,6.1,6,4,HIGH,High,Low,Yes,No,Medium,High,Public,Positive,No,High School,Near,Female,85.0,High
+STU1448,25,87,66,4.4,1,0,Medium,Medium,Medium,Yes,No,Medium,Medium,Private,Neutral,No,College,Near,Female,99.0,High
+STU1060,,85,69,4.5,3,1,Medium,Low,High,Yes,No,Medium,Medium,Private,Negative,No,High School,Near,Male,79.0,Medium
+STU1110,10,75,100,7.8,4,5,Medium,High,Low,Yes,Yes,Low,Medium,Public,Neutral,No,,Moderate,Male,88.0,High
+STU1334,9,58,89,9.1,2,0,Medium,Medium,Medium,Yes,No,Low,Medium,Private,Negative,No,College,Moderate,Male,94.0,
+STU1274,29,91,56,6.1,3,0,Medium,Low,Low,Yes,No,Medium,Medium,Public,Neutral,No,College,Near,Male,94.0,High
+STU1029,8,82,85,9.8,5,4,Medium,Medium,High,Yes,Yes,Low,Medium,Public,Neutral,No,College,Near,Female,92.0,High
+STU1365,13,87,88,8.2,0,3,Low,Low,Low,Yes,No,High,Medium,Public,Positive,No,,Near,Male,100.0,High
+STU1185,10,96,81,6.9,6,3,Medium,High,Medium,Yes,No,High,Medium,Private,Neutral,No,High School,Near,Male,92.0,High
+STU1026,16,57,73,8.7,1,2,Medium,Medium,Medium,Yes,Yes,Low,Medium,Public,Neutral,No,,Moderate,Female,86.0,High
+STU1007,12,99,91,9.7h,5,5,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,College,Far,Male,100.0,High
+STU1181,23,87,87,4.8,6,2,Medium,High,High,Yes,Yes,Medium,Low,Public,Positive,No,High School,Moderate,Male,94.0,Excellent
+STU1477,13,58,88,7.8,3,3,Low,Medium,High,Yes,Yes,High,High,Public,Positive,No,Postgraduate,,Male,92.0,High
+STU1108,15,86,67,9.8,2,5,Medium,Low,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,Postgraduate,Near,Male,94.0,High
+STU1037,27,67,70,4.9,5,3,Low,High,Medium,Yes,No,Low,Medium,Public,Positive,No,College,Moderate,Female,90.0,High
+STU1157,38,55,52,6.5,5,0,High,Medium,Medium,No,Yes,Medium,Medium,Public,Neutral,No,College,Near,Male,84.0,High
+STU1493,11,92,58,6.5,1,3,High,Medium,Medium,Yes,Yes,Low,Low,Public,Neutral,No,College,,Female,93.0,High
+STU1118,31,95,74,4.4,0,2,medium,High,Medium,Yes,Yes,Medium,High,Public,Neutral,No,High School,Moderate,Male,100.0,High
+STU1114,14,81,73,8.1,5,3,Medium,High,Low,Y,Yes,,High,Public,Neutral,No,High School,Near,Male,96.0,High
+STU1271,5,89,81,8.4,6,4,Medium,Medium,Medium,No,Yes,Medium,Medium,Public,Negative,Yes,College,Near,Female,87.0,High
+STU1175,18,72,76,-2.0,5,4,High,Medium,Low,Yes,Yes,High,Medium,Private,Negative,No,High School,Near,Male,86.0,HIGH
+STU1208,36,70,49,7.7,5,3,Medium,High,High,No,No,Low,,Public,Negative,No,College,Near,Female,94.0,High
+STU1203,29,65,73,4.6,3,5,Low,High,Medium,Yes,Yes,,High,Public,Positive,No,College,Moderate,Female,95.0,High
+STU1144,9,58,54,4.5,2,0,Medium,High,Medium,Yes,Yes,Medium,High,Public,Positive,No,Postgraduate,Moderate,Female,73.0,Medium
+STU1194,4,74,54,6.4,3,5,High,Medium,Medium,Yes,yes,Medium,Medium,Public,Neutral,No,College,Near,Female,76.0,Medium
+STU1388,37,85,69,6.4,4,2,medium,Medium,Medium,Yes,No,Medium,High,Public,Negative,No,College,Far,Male,100.0,High
+STU1400,3,76,61,,2,3,Medium,High,High,No,No,Medium,Medium,Public,Positive,No,Postgraduate,Near,Male,86.0,High
+STU1423,,93,62,8.0,1,3,Low,Medium,High,Yes,No,Medium,Medium,Public,Neutral,No,College,,Male,92.0,High
+STU1497,14,80,48,6.7,4,3,Low,Low,Medium,Yes,No,Low,Medium,Public,Neutral,No,College,Near,Male,82.0,High
+STU1402,33,62,70,6.0,4,5,Medium,High,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,Postgraduate,Moderate,Female,96.0,High
+STU1469,8,90,79,4.6,5,4,High,High,Medium,No,Yes,Medium,Medium,Public,Neutral,No,,Moderate,Female,94.0,High
+STU1141,,55,83,8.8,0,3,Low,Low,Medium, Yes,Yes,Medium,Low,Public,Positive,No,High School,Moderate,Male,90.0,High
+STU1384,38,78,50,8.1,3,5,Medium,Low,High,Yes,Yes,Low,Medium,Public,Negative,No,High School,Near,Male,95.0,High
+STU1067,27,64,71,7.6,5,0,Low,Low,Low,Yes,yes,Medium,Low,Public,Neutral,Yes,Postgraduate,Moderate,Male,87.0,High
+STU1078,25,80,96,8.3,6,3,Medium,High,Low,Yes,Yes,Medium,Medium,Public,Negative,No,High School,Moderate,Female,100.0,High
+STU1168,3,56,95,9.2,6,5,High,High,Medium,No,Yes,Medium,Low,Public,Positive,No,College,Far,Female,84.0,High
+STU1188,30,83,58,5.6h,1,1,Medium,Medium,High,Yes,Yes,Medium,,Public,Positive,No,College,Near,Male,91.0,High
+STU1461,,56,78,5.6,1,4,High,Medium,Medium,YES,No,Medium,High,Public,Neutral,No,Postgraduate,Near,Female,88.0,HIGH
+STU1395,6,66,,6.4,6,4,medium,Low,Medium,Yes,Yes,High,High,Public,Positive,No,High School,Near,Male,87.0,High
+STU1237,19,80,76,8.9,6,4,Medium,Medium,Medium,Yes,Yes,High,Medium,Public,Neutral,No,High School,Moderate,Male,99.0,High
+STU1193,27,71,51,4.4,5,3,Low,Medium,Medium,Yes,No,Medium,Medium,Public,Negative,No,College,Moderate,Female,94.0,High
+STU1081,9,82,68,8.1,5,3,High,High,Medium,Yes,Yes,High,Medium,Public,Neutral,No,High School,Far,Male,88.0,High
+STU1109,28,65,95,6.1,5,1,Medium,High,High,Yes,No,Low,Medium,Private,Positive,No,Postgraduate,Near,Male,100.0,High
+STU1460,26,76,86,8.3,2,0,Medium,High,Medium,No,No,High,Medium,PUBLIC,Positive,No,High School,Moderate,Female,99.0,High
+STU1145,28,55,54,8.1,0,0,High,High,Low,Yes,Yes,Medium,Medium,Private,Positive,No,College,Near,Female,80.0,High
+STU1092,34,83,51,,4,5,Medium,High,Medium,Yes,No,Low,Low,Public,Positive,No,Postgraduate,Moderate,Female,91.0,High
+STU1152,33,93,72,6.5,6,3,Medium,Low,High,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Near,FEMALE,100.0,High
+STU1244,5,97%,84,7.2,6,2,Low,Low,Low,Yes,Yes,Low,High,Public,Neutral,No,Postgraduate,Near,Female,88.0,High
+STU1414,34,80,94,6.4,2,1,Low,High,Medium,Yes,Yes,Medium,Low,Public,Neutral,No,Postgraduate,Far,Male,100.0,High
+STU1018,22,73,52,9.7,4,2,High,Medium,Low,Yes,No,High,High,Public,Neutral,No,High School,,Female,120,High
+STU1083,36,95,93,8.5,2,5,Medium,Medium,High,Yes,Yes,Low,High,Private,Negative,No,,Far,Male,100.0,High
+STU1103,-4,99,51,7.2,6,2,Medium,Medium,Medium,Y,Yes,High,Low,Public,Negative,No,College,Far,Female,87.0,High
+STU1165,34,91,91,6.8,3,0,High,High,Medium,Yes,Yes,Medium,Low,Public,Neutral,No,College,Moderate,Female,100.0,High
+STU1163,38,77,52,6.2,3,4,Low,High,Medium,Yes,No,Medium,Medium,Public,Neutral,No,Postgraduate,Near,Male,96.0,High
+STU1199,34,56,63,9.2,0,3,Medium,Low,High,Yes,No,Medium,Medium,Public,Neutral,No,College,Moderate,Female,96.0,High
+STU1255,23,82,,8.7,2,1,High,High,High,Yes,No,Medium,Medium,Public,Negative,No,,Far,Female,95.0,High
+STU1074,10,82,98,8.8,2,5,High,Medium,High,No,No,High,Medium,Public,Negative,No,College,Far,Male,97.0,High
+STU1323,3,85,49,9.0,4,3,High,Medium,Medium,Yes,No,Low,Medium,Public,Positive,No,College,Near,Male,76.0,Medium
+STU1238,19,99,61,4.5,5,3,Medium,High,Medium,Y,No,Low,Low,Public,Neutral,No,Postgraduate,Near,Male,92.0,High
+STU1496,8,77,94,7.7,5,2,High,High,High,Yes,No,High,Medium,Public,Positive,No,High School,Near,Female,90.0,High
+STU1119,38,89,60,7.5,0,5,High,Medium,Medium,Yes,Yes,Low,High,Private,Negative,No,High School,Near,Female,99.0,High
+STU1304,10,60,,6.7,5,4,High,High,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Far,Female,85.0,High
+STU1312,37,75,93,7.9,5,2,High,Medium,Low,No,Yes,Medium,Medium,Public,Negative,No,High School,,Female,100.0,High
+STU1266,34,100,80,4.4,0,0,Low,High,Low,Yes,No,Medium,Low,Private,Neutral,No,Postgraduate,Far,Male,,High
+STU1229,37,55,88,9.6h,3,4,Medium,High,Low,Yes,No,Low,High,Private,Positive,No,College,Near,Female,99.0,High
+STU1421,36,94,83,4.4,5,4,Medium,High,High,Yes,No,Medium,High,Public,Neutral,No,Postgraduate,Moderate,Female,100.0,High
+STU1492,10,94,89,8.9,6,3,Medium,High,Low,Yes,No,High,Medium,PUBLIC,Positive,No,College,,Female,95.0,High
+STU1305,30,80,70,7.1,4,5,Medium,High,Medium,Yes,Yes,Low,Medium,Public,Negative,No,College,Moderate,MALE,96.0,High
+STU1392,20,65,85,10.0,4,5,High,High,Low,yes,No,High,Low,Public,Negative,No,College,Moderate,Female,99.0,High
+STU1437,22,94,84,8.6,5,1,LOW,Medium,Medium,Yes,No,Low,Medium, Pubic ,Positive,No,High School,Moderate,Female,,High
+STU1403,28,65,65,8.0,3,1,Low,Medium,Medium,Yes,Yes,Medium,High,Private,Neutral,No,Postgraduate,Near,Male,90.0,High
+STU1284,34,71,84,9.4,3,0,Medium,Low,Medium,Yes,NO,Medium,High,Private,Neutral,No,College,Far,Male,100.0,High
+STU1286,33,74,56,5.7,5,0,High,Low,High,Yes,Yes,Medium,,Public,Neutral,No,High School,Near,Female,86.0,High
+STU1036,10,57,65,,3,0,High,High,Low,Yes,Yes,Medium,Medium,Private,Negative,No,,Near,Male,79.0,Medium
+STU1196,21,59,77,7.6,1,2,Medium,Medium,High,Yes,Yes,Low,High,Public,Negative,No,Postgraduate,,Female,94.0,High
+STU1139,2,63,73,6.7,4,2,High,Medium,Low,Yes,Yes,High,Low,PUBLIC,Positive,No,,Near,Female,84.0,High
+STU1383,31,69,60,9.6,0,3,High,Medium,High,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Male,94.0,High
+STU1262,28,68,50,9.8,2,2,Medium,Low,High,Yes,Yes,Low,High,Private,Positive,No,College,Moderate,Female,87.0,High
+STU1297,24,62,46,5.4,2,1,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Public,Negative,No,Postgraduate,Near,Male,84.0,High
+STU1298,3,94,98,9.8,3,5,Medium,Medium,Low,Yes,Yes,Medium,Medium,Public,Positive,No,Postgraduate,Moderate,Female,96.0,High
+STU1059,16,69%,96,7.0,0,1,High,High,Low,Yes,Yes,Medium,Medium,Public,Neutral,No,,Near,Female,94.0,High
+STU1111,16,80,63,9.6,6,1,Medium,Medium,High,Yes,Yes,Low,Low,Public,Positive,No,High School,Near,Male,91.0,High
+STU1275,31,82,67,6.2,3,5,High,High,Low,Yes,No,Low,Medium,Public,Negative,No,Postgraduate,Near,Female,95.0,High
+STU1268,,99,82,5.5,5,0,Medium,Low,High,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1411,13,59,95,4.0,6,0,Medium,Low,High,Yes,No,Low,Medium,Public,Negative,Yes,College,Moderate,Female,91.0,High
+STU1150,16,85,67,28.0,3,5,High,Low,High,Yes,No,Low,High,Public,Positive,No,College,Near,Female,91.0,High
+STU1218,10,83,49,6.4,4,2,Medium,Low,Medium,Yes,Yes,Low,Medium,Public,Positive,No,High School,Near,Male,80.0,High
+STU1038,3,82,90,8.9,2,4,Medium,Medium,Medium,Yes,No,High,,Public,Positive,No,High School,Near,Female,97.0,High
+STU1329,23,60,63,5.0,1,1,High,Medium,Low,Yes,Yes,High,Low,Public,Neutral,No,High School,Near,Female,87.0,High
+STU1198,,60,65,8.2,1,0,Medium,High,High,Yes,No,Low,High,Private,Negative,No,High School,Near,Male,84.0,High
+STU1450,33,93,57,6.1,3,2,Medium,Medium,High,Yes,Yes,Low,Medium,Public,Positive,No,Postgraduate,Near,Male,95.0,High
+STU1146,10,94,63,7.9,0,5,Medium,Medium,Medium,Yes,Yes,Low,Medium,Private,Neutral,No,Postgraduate,Far,Male,90.0,High
+STU1391,11,68,70,7.9,6,2,High,Low,Medium,Yes,Yes,Medium,Low,Public,Negative,No,College,Moderate,Female,85.0,High
+STU1147,38,86,90,5.6,0,3,Low,Medium,Medium,Yes,yes,Low,Medium,Private,Neutral,No,High School,Moderate,Female,100.0,High
+STU1321,29,63,98,7.1,0,4,Medium,Medium,Medium,Yes,yes,Medium,Medium,Public,Negative,No,College,,Male,100.0,High
+STU1299,28,98,87,5.1,5,0,Medium,Low,Low,Yes,No,High,,Public,Positive,No,Postgraduate,Near,Male,100.0,
+STU1123,37,82,45,9.2,5,1,Low,High,Medium,Yes,No,Low,High,Public,Positive,No,High School,Near,Female,94.0,High
+STU1453,14,83,60,5.5,1,0,High,Medium,High,Yes,No,High,Medium,Public,Positive,No,High School,Moderate,Female,86.0,High
+STU1096,36,60,93,4.0,6,0,Medium,Low,Medium,Yes,Yes,High,High,Public,Positive,Yes,Postgraduate,Far,Female,95.0,High
+STU1143,,67,76,5.3,1,4,Medium,Low,Medium,Y,Yes,Low,Medium,Public,Neutral,Yes,High School,Near,Female,81.0,High
+STU1239,3,81,94,9.4,4,1,Medium,Medium,Medium,Yes,Yes,Medium,High,Public,Positive,No,College,Near,Female,93.0,High
+STU1331,16,74,96,8.4,4,1,Medium,Medium,Low,No,Yes,Low,High,Public,Neutral,No,College,Near,Male,100.0,High
+STU1097,23,72,64,5.7,0,4,Medium,Medium,Low,Yes,Yes,High,Medium,Public,Neutral,No,Postgraduate,Near,Female,89.0,High
+STU1416,30,79,73,,2,5,High,Medium,High,Yes,Yes,Low,High,Public,Negative,No,College,Near,Female,98.0,High
+STU1368,38,59,54,9.8,4,1,Low,High,Medium,Yes,Yes,Low,High,Public,Positive,No,College,Near,Female,92.0,High
+STU1122,30,60,62,4.3,3,5,Medium,High,High,No,Yes,Low,Low,Public,Neutral,No,High School,,Female,95.0,High
+STU1183,17,69,48,6.6,5,4,Medium,High,High,No,No,Medium,Low,Public,Neutral,No,High School,Moderate,Female,83.0,High
+STU1202,12,97,80,6.9,0,5,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,  ,Near,Female ,95.0,High
+STU1246,15,80,89,4.5,6,4,High,Medium,Medium,Yes,No,Medium,,Private ,Positive,No,Postgraduate,Near,Male,97.0,High
+STU1320,16,78,68,5.0,4,5,Medium,Low,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,High School,Moderate,Female,86.0,High
+STU1311,8 hrs,76,80,5.5,4,2,Medium,Low,Low,Yes,Y,Medium,Low,Private,Negative,No,Postgraduate,Near,Male,80.0,High
+STU1369,23,77,99,4.6,0,2,High,Low,High,Yes,No,Low,Medium,Public,Negative,No,,Far,Female,95.0,High
+STU1494,18,60,100,8.0,4,0,High,Medium,High,Yes,No,Medium,High,Public,Neutral,No,College,Far,Male,87.0,High
+STU1417,14,99,62,6.7,2,4,Medium,High,Medium,Yes,No,Medium,High,Public,Negative,No,Postgraduate,Near,Male,87.0,
+STU1296,23,88,90,5.1,6,4,High,Medium,Medium,Yes,Yes,High,Low,Public,Neutral,No,Postgraduate,Moderate,Male,96.0,High
+STU1125,33,59,95,9.8,1,4,High,High,High,Yes,Yes,,,Public,Positive,No,Postgraduate,Moderate,female,99.0,High
+STU1316,17,84,98,9.8,1,1,Low,Medium,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Moderate,Female,96.0,High
+STU1223,21,72,78,5.2,0,1,High,Medium,High,Yes,Yes,Medium,Low,Public,Positive,No,High School,Moderate,Female,91.0,High
+STU1440,38,60,67,9.7,0,3,High,Medium,Low,Yes,Yes,Low,High,Public,Negative,Yes,High School,Moderate,Female,100.0,High
+STU1219,36,86,81,4.8,1,3,Low,Medium,Medium,No,Yes,Medium,Medium,Public,Neutral,Yes,High School,Moderate,Male,100.0,High
+STU1129,3,,98,4.1,3,3,High,Medium,Low,No,Yes,Medium,,Public,Neutral,No,Postgraduate,Moderate,Female,79.0,
+STU1442,25,57,83,5.2,0,5,Low,Medium,Medium,Yes,Y,High,High,Public,Negative,No,Postgraduate,Near,Female,93.0,High
+STU1301,,96,95,7.0,6,1,Medium,High,Medium,Yes,No,Low,N/A,Private,Neutral,No,College,Far,Female,100.0,High
+STU1405,25,91,51,8.6,1,2,High,Medium,Medium,Yes,Yes,High,Medium,Public,Negative,No,Postgraduate,Far,female,90.0,High
+STU1397,17,89,54,8.7,0,5,Medium,Medium,Medium,Yes,Yes,High,High,Public,Positive,No,Postgraduate,Far,M,88.0,High
+STU1428,11,87,75,7.1,6,3,High,Medium,Medium,No,No,Low,Medium,Private,Positive,No,Postgraduate,Moderate,Male,86.0,High
+STU1373,6,67,60,5.1,3,1,High,Low,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Far,Male,79.0,Medium
+STU1307,36,99,65,7.6,6,5,High,Medium,Medium,Yes,Yes,High,Medium,Public,Positive,No,Postgraduate,Near,Male,100.0,High
+STU1294,25,90,65,8.3,4,1,Medium,Medium,Medium,Y,Yes,Medium,High,Public,Positive,No,,Near,Male,97.0,High
+STU1457,31,81,46,7.2,6,2,High,Low,Medium,Yes,No,Medium,,Public,Positive,No,College,Moderate,Male,98.0,High
+STU1356,35,80,88,7.8,1,0,Medium,Medium,Low,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1112,16,79,76,4.6,3,2,Medium,Medium,Low,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Moderate,Male,91.0,High
+STU1179,35,88,100,6.9,5,5,High,Medium,Medium,Yes,No,Medium,Low,Public,Negative,No,College,Moderate,Male,100.0,High
+STU1322,35,57,66,6.0h,4,5,Low,Low,Medium,Yes,Yes,Low,Medium,Private,Positive,No,Postgraduate,Near,Female,94.0,High
+STU1355,2,55,81,9.7,5,3,High,Medium,Medium,Yes,No,Low,N/A,Private,Neutral,No,College,Moderate,Female,86.0,High
+STU1346,20,59,69,6.7,1,1,Low,High,Medium,Yes,Yes,High,Medium,Private,Neutral,Yes,,Near,Male,90.0,High
+STU1302,18 hrs,95,97,5.5,4,1,Medium,High,Low,Yes,Yes,High,Medium,Private,Positive,No,High School,Moderate,Male,97.0,High
+STU1393,33,63,,4.3,4,0,Medium,Medium,High,Yes,Yes,Low,Medium,Public,Neutral,No,College,Far,Female,96.0,High
+STU1233,26,80,74,9.2,3,1,Medium,Low,Low,Yes,No,,High,Private,Neutral,No,High School,Near,Male,94.0,High
+STU1471,15,78,90,5.5,1,1,Medium,Medium,Low,Yes,Yes,High,Medium,Public,Negative,No,Postgraduate,Near,Male,90.0,High
+STU1476,36,83,97,4.3,5,3,High,Medium,High,Yes,Yes,Low,Medium,Public,Negative,No,College,Moderate,Female,100.0,High
+STU1164,33,69,98,9.2,4,2,Medium,Low,Medium,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1317,15,65,78,6.7,6,3,Medium,Medium,High,Yes,Yes,Medium,Low,Public,Positive,No,Postgraduate,Near,Female,92.0,high
+STU1136,29,71,48,,0,2,High,High,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,College,Near,Female,85.0,High
+STU1197,33,88,67,5.7,0,0,Low,Low,Medium,Yes,No,Medium,Low,Private,Positive,No,High School,Far,Male,93.0,High
+STU1258,,78,78,7.3,6,1,Medium,High,Medium,Yes,No,Low,High,Private,Positive,Yes,Postgraduate,Moderate,Female,100.0,
+STU1232,36,66,54,8.3,5,3,Low,Medium,Medium,Yes,Yes,Medium,Medium,Private,Positive,No,College,Near,Male,95.0,High
+STU1115,33,67,93,4.4,4,2,High,High,Medium,Yes,Yes,Low,,Public,Neutral,No,High School,Far,Male,100.0,High
+STU1120,24,55,84,6.1,5,4,Medium,Medium,Low,Yes,Yes,Medium,,Private,Negative,No,High School,Near,Female,92.0,High
+STU1418,13,96,75,5.4,1,2,High,Medium,Medium,Yes,No,High,High,Public,Neutral,Yes,Postgraduate,Moderate,Male,93.0,High
+STU1224,25,82,97,,6,0,Medium,High,Medium,Yes,No,Low,High,Public,Positive,No,College,,Female,99.0,High
+STU1424,27,94,86,7.7,5,5,High,High,High,Yes,Yes,High,Low,Private,Neutral,No,High School,Near,Male,100.0,High
+STU1353,13,74,47,9.8,3,1,Low,Medium,Low,Yes,Yes,Medium,High,Public,Neutral,Yes,College,Near,Female,82.0,Excellent
+STU1127,23,59,94,4.8,0,2,Medium,High,Medium,Yes,No,,Medium,Private,Positive,Yes,High School,Moderate,Male,90.0,High
+STU1442,25,57,83,5.2,0,5,Low,Medium,Medium,Yes,Y,High,High,Public,Negative,No,Postgraduate,Near,Female,93.0,High
+STU1285,22,67,78,6.5,3,5,Low,High,Medium,Yes,No,Medium,Medium,Public,Neutral,No,Postgraduate,Near,Male,90.0,High
+STU1433,12,71,78,6.4,1,3,Medium,Medium,Medium,Yes,YES,Low,,Private,Neutral,No,High School,Near,Male,91.0,High
+STU1107,27,,74,7.2,3,3,High,Low,Medium,No,no,High,,Public,Neutral,No,High School,Moderate,Female,95.0,High
+STU1441,10,60,88,4.1,0,3,Medium,Medium,Medium,No,Yes,Medium,High,Private ,Neutral,No,College,Moderate,Male,83.0,High
+STU1341,17,65,53,4.3,6,2,Low,High,Low,No,No,Medium,Medium,Private,Positive,No,Postgraduate,Near,Male,83.0,High
+STU1133,21,64,74,8.6,4,1,Medium,High,Medium,Yes,YES,Medium,Medium,Private,Neutral,No,High School,Moderate,Female,91.0,High
+STU1382,,65,98,4.2,6,4,Medium,Medium,Medium,No,No,Low,Medium,Public,Positive,Yes,College,Near,Female,99.0,High
+STU1044,15,99,99,4.5,4,1,Medium,Medium,Medium,Yes,No,Medium,Medium,Public,Negative,No,High School,Far,Male,98.0,High
+STU1486,36,97,64,9.0,5,0,Medium,High,Medium,Yes,Yes,Low,Medium,Private,Neutral,No,College,Near,Female,100.0,High
+STU1065,19,65,51,7.0,2,5,Low,High,High,Yes,Yes,Medium,Medium,Public,Positive,No,High School,Moderate,Male,81.0,High
+STU1283,36,79,71,9.2,3,2,Medium,High,Medium,Yes,Yes,Medium,High,Public,Neutral,No,,Near,F,100.0,High
+STU1085,6,81,87,9.3,6,1,Medium,Medium,High,Yes,Yes,Low,Low,PUBLIC,Neutral,No,College,Moderate,Male,88.0,High
+STU1242,37,76,58,6.7,1,5,Low,Medium,Medium,No,Yes,Medium,Low,Public,Neutral,No,High School,Far,FEMALE,97.0,High
+STU1186,7,71,98,4.4,4,0,High,Medium,High,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Female,89.0,High
+STU1404,21,95,66,8.8,4,2,High,High,High,Yes,Y,Medium,High,Private,Positive,No,Postgraduate,Near,Male,93.0,High
+STU1159,3,59,99,5.4,5,4,Medium,Medium,Medium,Yes,Yes,Medium,High,Private,Negative,No,College,Near,female,92.0,High
+STU1012,23,79,80,9.7,6,1,Low,Medium,Medium,Yes,Yes,High,Low,Private,Neutral,No,High School,Moderate,Male,98.0,High
+STU1035,15,55,81,8.5,6,1,Medium,High,High,Yes,No,Medium,High,Private,Positive,No,Postgraduate,Near,Female,84.0,High
+STU1028,38,67,84,4.3,1,2,Medium,Medium,Medium,Yes,Yes,Low,High,Public,Positive,No,High School,Moderate,Female,,High
+STU1170,33,93,72,8.6,1,5,Medium,Medium,Medium,Yes,No,Medium,Low,Public,Negative,No,High School,Near,Female,100.0,High
+STU1142,4,99,47,8.2,4,5,High,High,Medium,Yes,No,Medium,High,Private,Positive,No,High School,Near,Male,79.0,Medium
+STU1420,3,72,96,5.4,4,3,Medium,Medium,Medium,Yes,No,Medium,High,Private,Positive,No,High School,Near,Female,90.0,High
+STU1367,17,64,61,,3,3,Medium,Low,High,Yes,No,High,High,Public,Positive,No,High School,Moderate,Male,86.0,High
+STU1221,17,75,74,8.1,1,1,High,Low,High,Yes,Yes,Low,Low,Private,Positive,No,High School,Moderate,Male,90.0,High
+STU1095,38,,85,7.0,6,3,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Private,Positive,No,Postgraduate,Near,Female,100.0,High
+STU1051,30,91,97,8.9,0,2,Medium,High,High,Yes,No,Medium,Medium,Public,Positive,No,High School,Near,Female,100.0,High
+STU1240,,63,95,7.3,2,0,High,Low,Low,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Moderate,Male,100.0,High
+STU1396,5,89,76,9.2,2,4,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Near,Female,91.0,High
+STU1351,24,74,83,4.9,0,2,High,Medium,High,No,No,Low,Medium,Public,Neutral,No,College,Far,Female,95.0,High
+STU1399,17,94,51,8.4,2,1,Medium,Medium,High,Yes,Yes,Medium,Medium,Public,Positive,Yes,High School,Near,Male,,High
+STU1178,6,81,76,,5,2,Medium,Low,Medium,Yes,Yes,Medium,High,Public,Positive,No,High School,Near,Female,87.0,High
+STU1041,8,92,67,7.2,5,3,Low,Medium,Medium,Yes,Yes,High,Low,Public,Positive,No,College,Far,Female,90.0,high
+STU1495,39,62,74,4.6,4,0,High,Medium,High,Yes,Yes,Medium,,Public,Neutral,No,High School,Near,Male,98.0,High
+STU1408,34,89,97,8.9,3,2,High,High,Medium,YES,Yes,Medium,Medium,Public,Negative,No,College,Near,Female,100.0,High
+STU1206,32,,45,4.9,0,3,Medium,Low,Low,Yes,Yes,Low,Low,Private,Negative,No,,Far,Male,96.0,High
+STU1282,32,98,50,6.9,4,1,Medium,Medium,Low,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Near,Male,,High
+STU1358,26,,95,6.7,1,4,Low,Low,Medium,Yes,Yes,Low,Medium,Public,Neutral,No,College,Moderate,Male,99.0,High
+STU1254,13,80,48,5.1,5,4,Medium,Medium,Medium,Yes,No,Medium,Low,Private,Positive,No,College,Far,Female,80.0,High
+STU1434,30,87,47,7.5,2,3,High,Medium,Medium,Yes,No,Medium,Medium,Private,Negative,No,College,Near,FEMALE,88.0,High
+STU1004,20,92,62,6.3,6,5,Medium,Low,Medium,Yes,No,Medium,Low,PUBLIC,Neutral,No,Postgraduate,Near,Female,89.0,High
+STU1256,23,77,73,8.0,1,4,High,High,Medium,Yes,Yes,,,Public,Neutral,No,College,Far,Male,96.0,high
+STU1472,32,69,96,9.8,0,2,High,Medium,Medium,Yes,No,Medium,Medium,Private,Positive,No,High School,Moderate,Male,100.0,High
+STU1100,2 hrs,56,72,7.8,5,3,Medium,High,Low,Yes,Yes,High,Medium,Public,Neutral,No,Postgraduate,unknown,Female,83.0,High
+STU1226,25,76,79,7.8,4,5,Low,Medium,Low,Yes,No,,High,Private,Neutral,No,High School,Near,Male,93.0,High
+STU1449,24,,69,9.6,4,4,High,High,High,Yes,No,High,Low,Public,Neutral,No,Postgraduate,Far,Female,99.0,High
+STU1213,2,79,47,7.1,2,3,Low,Low,High,YES,Yes,Low,Medium,Public,Negative,No,College,Near,Female,78.0,Medium
+STU1444,36,,100,7.9,6,4,High,Medium,Medium,Yes,Yes,Medium,Medium,Public,Positive,No,Postgraduate,Near,Male,94.0,High
+STU1171,7,92,91,9.1,5,0,medium,Medium,Medium,Yes,No,High,Medium,Public,Negative,No,College,Near,M,97.0,High
+STU1098,28,,,7.7,6,3,Medium,Medium,Medium,Yes,Yes,Medium,Low,Private,Positive,No,College,Moderate,Male,97.0,High
+STU1292,32,99,,8.4,6,1,High,Medium,Medium,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Female,,High
+STU1215,6,,99,6.1,5,5,Medium,High,Medium,Yes,No,Medium,High,Public,Neutral,No,College,,Female,97.0,high
+STU1061,15,55,70,5.3,1,1,Low,Medium,Medium, Yes,Yes,Medium,High,Public,Positive,No,Postgraduate,Moderate,Female,85.0,High
+STU1047,5,75,59,4.8,4,1,Medium,Medium,Medium,Yes,No,Low,High,Public,Neutral,No,,Moderate,Male,83.0,High
+STU1032,19,62,67,10.0,0,0,Medium,Medium,Medium,N,No,Medium,Medium,Public,Negative,No,College,Near,Male,89.0,High
+STU1267,29,97,85,,3,4,High,Medium,Medium,No,No,,High,Public,Positive,No,Postgraduate,Far,Female,100.0,High
+STU1327,26,78,91,8.2,4,4,High,Medium,High,Yes,No,,Medium,Public,Positive,No,College,,Female,100.0,High
+STU1200,19,67,92,8.7,4,5,Medium,High,Medium,Yes,no,High,High,Public,Neutral,No,High School,Moderate,Female,96.0,High
+STU1470,29,99,83,7.4,3,1,High,Medium,High,Yes,Yes,High,Medium,Private,Positive,No,College,Near,Female,100.0,High
+STU1027,4,99,58,6.1,2,5,Medium,High,High,Yes,Yes,High,Medium,Private,Neutral,No,High School,Near,Male,81.0,High
+STU1410,38,91,53,7.3,3,3,High,High,Low, Yes,No,High,Low,Private,Neutral,No,High School,Moderate,Female,100.0,High
+STU1230,39,59,68,4.3,4,3,Medium,High,High,Yes,Yes,Medium,Low,Public,Negative,No,,Near,Female,92.0,High
+STU1260,9,,81,5.4,0,0,Medium,Low,High,Yes,No,Medium,High,Private,Positive,No,Postgraduate,Near,Male,92.0,High
+STU1378,27,91,65,7.0,1,0,Med,Medium,Medium,No,Yes,Low,Medium,Private,Positive,Yes,College,Near,Male,,High
+STU1288,34,58,97,9.5,1,1,Low,Medium,High,Yes,Yes,Low,Medium,Private,Neutral,No,High School,Near,Male,100.0,High
+STU1162,24,71,67,7.9,5,2,LOW,High,Medium,yes,Yes,Medium,High,Private,Positive,No,High School,Moderate,Male,92.0,Excellent
+STU1391,11,68,70,7.9,6,2,High,Low,Medium,Yes,Yes,Medium,Low,Public,Negative,No,College,Moderate,Female,85.0,High
+STU1447,33,83,73,9.6,1,5,Low,High,High,No,Y,Low,Low,Public,Positive,Yes,High School,Moderate,Female,100.0,High
+STU1138,34,68,52,6.6,1,2,Low,Medium,Low,Yes,Yes,,Medium,Public,Negative,Yes,High School,Near,Male,92.0,High
+STU1062,24,57,55,8.1,3,5,High,High,Medium,Yes,Yes,High,Medium,Public,Positive,No,Postgraduate,Far,Female,87.0,High
+STU1135,12,73,95,6.7,3,0,High,Medium,Medium,Yes,No,Medium,Medium,Private,Neutral,No,College,Far,Male,98.0,High
+STU1128,120,92,46,8.5,4,4,High,High,Low,Yes,Yes,High,Medium,Public,Positive,No,High School,Near,Female,91.0,High
+STU1066,25,66,62,6.9,4,5,Medium,Medium,Medium,No,Yes,Low,Low,Public,Negative,No,Postgraduate,Far,Male,94.0,High
+STU1008,25,55,84,8.7,4,3,Low,Medium,High,Yes,Yes,Low,Medium,Public,Negative,No,High School,Near,Female,95.0,High
+STU1326,23,90,80,7.7,4,2,High,High,Medium,Yes,Yes,Medium,High,Public,Neutral,Yes,College,Moderate,Male,99.0,High
+STU1490,19,,93,8.7,3,3,Low,High,Medium,Yes,No,Medium,Medium,Public,Negative,Yes,High School,Near,Male,90.0,High
+STU1064,17,77,46,9.1,3,0,High,Medium,Medium,Yes,Yes,Medium,High,Private,Positive,Yes,High School,Moderate,Male,84.0,High
+STU1300,3,73,45,9.1,5,1,Medium,High,High,Yes,yes,Medium,Medium,Private,Positive,No,Postgraduate,Moderate,Female,76.0,Medium
+STU1014,25,,48,7.7,1,4,Low,Medium,High,Yes,Yes,Medium,Medium,Public,Neutral,No,High School,Moderate,Female,86.0,High
+STU1156,4,66,73,9.9,6,4,Medium,High,Medium,Yes,Yes,Medium,Low,Public,Neutral,No,College,Far,Male,80.0,High
+STU1040,,87,98,5.3,1,0,Medium,Low,Low,Yes,No,Medium,High,Public,Neutral,No,High School,Near,Male,100.0,High
+STU1379,27,63,61,7.7,2,4,Low,Medium,Low,Yes,Yes,Low,Medium,Private,Neutral,No,High School,Near,Female,90.0,High
+STU1484,32,90,69,7.7,2,4,Low,High,Low,Yes,Yes,Medium,Low,Private,Neutral,No,College,Far,Male,92.0,High
+STU1425,9,68,83,6.8,6,1,High,Low,Medium,Yes,Yes,Medium,High,Public,Neutral,No,College,Moderate,Female,81.0,High
+STU1216,38,57,56,4.2,0,5,High,Medium,Low,Yes,Yes,Medium,Medium,Public,Positive,No,College,Near,Female,87.0,High
+STU1409,34,75,51,4.7,2,0,High,Medium,Medium,Yes,Yes,Medium,Medium,Public,Neutral,Yes,High School,Near,Male,90.0,High
+STU1279,38,93,65,7.5,6,4,High,Medium,Low,Yes,Yes,High,Medium,Private,Neutral,No,High School,Near,F,100.0,High
+STU1243,34,84,53,7.9,3,1,Medium,High,Medium,Yes,No,High,Medium,Public,Positive,No,,Near,Male,97.0,High
+STU1454,24,92,89,5.7,5,2,Low,High,Medium,Yes,Yes,Low,High,Private,Neutral,No,College,Moderate,Male,100.0,High
+STU1337,7,84,53,9.2,2,3,High,High,Low,Yes,Yes,High,High,Public,Positive,No,Postgraduate,Moderate,male,81.0,High
+STU1236,30,68,67,6.0,3,0,Medium,Medium,High,Yes,Yes,Low,High,Private,Positive,No,  ,Near,Male,92.0,High
+STU1207,31,65,91,7.0,5,0,Medium,Medium,Medium,Yes,No,Medium,Medium,Public,Neutral,No,High School,Near,Male,99.0,High
+STU1212,3,58,46,6.0,2,5,Medium,Medium,High,Yes,Yes,High,Medium,Public,Neutral,No,College,Moderate,Male,73.0,Medium
+STU1295,33,76,72,9.5,2,4,Low,Medium,Low,Yes,No,High,Low,Private,Positive,No,,,Female,96.0,High
+STU1481,24,81,91,9.3,5,1,Medium,High,Medium,No,Yes,High,Medium,Public,Negative,No,High School,Near,Male,98.0,High
+STU1251,4 hrs,69,66,5.3,1,0,Low,High,Medium,Yes,No,Medium,High,Private,Positive,No,College,Moderate,Male,80.0,High
+STU1122,30,60,62,4.3,3,5,Medium,High,High,No,Yes,Low,Low,Public,Neutral,No,High School,,Female,95.0,High
+STU1482,17,85,54,5.4,0,0,Medium,Low,High,Yes,Yes,Low,Low,Public,Positive,No,Postgraduate,Near,Male,85.0,High
+STU1303,34,91,80,9.2,4,2,Medium,Medium,Medium,No,Yes,Medium,Low,Private,Positive,No,,Moderate,Male,100.0,High
+STU1350,27,73%,69,4.2,2,2,High,Low,Low,Yes,No,Medium,High,Public,Negative,No,Postgraduate,Near,Female,,High
+STU1269,6,72,78,6.8,5,0,High,Low,Low,Yes,N,Low,Medium,Public,Negative,No,Postgraduate,Moderate,Male,89.0,High
+STU1201,2,97,63,4.2,5,0,Low,High,Low,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Near,Female,84.0,High
+STU1161,29,84,68,4.2,6,1,Low,High,High,Yes,Yes,Medium,High,Public,Positive,No,High School,Near,Female,94.0,High
+STU1043,36,98,98,7.5,6,1,High,High,Low,Yes,Yes,Low,Medium,Public,Positive,No,Postgraduate,Near,Male,100.0,High
+STU1217,33,81,64,4.5,4,3,Medium,Medium,Medium,No,No,Medium,High,Public,Neutral,No,High School,Moderate,MALE,97.0,High
+STU1401,29,83,67,6.4,0,3,MEDIUM,Medium,Medium,Yes,No,Medium,High,Public,Neutral,No,High School,Near,Female,93.0,High
+STU1190,21,64,99,5.9,1,3,Medium,Medium,Low,No,Yes,Low,High,Public,Positive,No,College,Moderate,Male,92.0,High
+STU1309,25,91,84,,5,2,Medium,High,High,Yes,Yes,,High,PRIVATE,Negative,No,High School,Moderate,Male,96.0,High
+STU1259,39,56,67,8.3,6,4,Medium,Medium,High,Yes,Yes,Medium,Low,PUBLIC,Neutral,No,High School,Near,Male,99.0,High
+STU1105,2,87,76,4.6,0,1,low,Low,Medium,No,No,Medium,Medium,Public,Positive,No,Postgraduate,Near,Male,82.0,High
+STU1053,27,89,,7.3,2,0,HIGH,High,Medium,yes,Yes,Low,Medium,Public,Neutral,No,,Far,Female,92.0,High
+STU1389,,59,56,7.9,3,0,High,Medium,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,College,Far,F,92.0,High
+STU1001,16,59,70,4.1,3,3,High,Medium,High,Yes,Yes,Medium,Medium,Public,Positive,No,College,unknown,Male,85.0,High
+STU1465,13,87,57,,6,2,Medium,Low,Low,Yes,No,,Medium,Public,Neutral,No,High School,Near,Male,88.0,High
+STU1267,29,97,85,,3,4,High,Medium,Medium,No,No,,High,Public,Positive,No,Postgraduate,Far,Female,100.0,High
+STU1049,7,75,91,9.7,3,5,High,High,Medium,Yes,No,Medium,High,Public,Neutral,No,Postgraduate,Near,Female,88.0,High
+STU1419,32,79,74,6.2,4,4,Medium,Medium,Medium,Yes,Yes,High,Medium,Public,Positive,No,College,Moderate,Male,98.0,High
+STU1080,18,82,97,8.2,1,3,Medium,Medium,High,Yes,Yes,Low,Medium,Public,Neutral,No,High School,Near,Female,98.0,High
+STU1205,24,70,46,9.9,5,3,High,Medium,Medium,No,Yes,Medium,Medium,Public,Neutral,No,Postgraduate,Far,Male,84.0,High
+STU1034,26,93,90,6.4,2,1,Medium,Low,Medium,Yes,Yes,Low,,Public,Positive,No,High School,Far,Male,99.0,High
+STU1430,35,69,79,4.2,0,0,high,Low,Low,Yes,no,Low,,Public,Neutral,No,College,Far,Female ,98.0,High
+STU1263,35,61,62,7.9,0,0,Low,High,Low,Yes,Yes,Medium,High,Public,Neutral,No,College,Moderate,Female,97.0,High
+STU1427,27,92,58,9.2h,0,2,Medium,Low,Medium, Yes,Yes,Low,Medium,Public,Neutral,No,Postgraduate,,Male,100.0,High
+STU1498,10,100,62,7.5,5,4,High,High,Medium,Yes,Yes,Medium,High,public,Positive,No,College,Near,Male,87.0,High
+STU1366,27,60,93,,1,5,High,Medium,Low,Yes,No,Medium,Medium,Private,Neutral,No,College,Near,Female,89.0,High
+STU1091,,-5,93,8.5,3,1,Low,Low,High,No,No,Medium,Medium,Private,Neutral,No,High School,unknown,Male,100.0,High
+STU1339,31,56,46,4.7,4,1,Medium,Low,Low,Yes,Yes,Medium,Medium,Public,Negative,No,High School,Near,Female,83.0,High
+STU1495,39,62,74,4.6,4,0,High,Medium,High,Yes,Yes,Medium,,Public,Neutral,No,High School,Near,Male,98.0,High
+STU1052,19,90,53,7.9,0,1,medium,Medium,Medium,No,No,High,High,Public,Neutral,No,College,Moderate,Male,86.0,
+STU1345,18,98,45,4.7,3,2,Medium,High,High,Yes,Yes,Medium,Medium,Public,Negative,Yes,High School,Moderate,Female,83.0,High
+STU1264,22,57,65,5.2,2,4,Medium,Low,High,Yes,Yes,Medium,Low,Public,Neutral,No,High School,Moderate,Male,85.0,High
+STU1241,17,80,61,8.9,5,2,Medium,Medium,Medium,Yes,Yes,Low,Medium,Public,Positive,No,High School,Near,Female,91.0,High
+STU1013,3,99,92,6.8,2,4,Medium,Low,High,Yes,Yes,Medium,Medium, Pubic ,Positive,No,Postgraduate,Moderate,Male,92.0,high
+STU1315,9,58,79,4.8,4,3,Low,High,Medium,Yes,Yes,Low,Low,Public,Positive,No,College,Near,Male,82.0,High
+STU1088,10,87,72,9.0h,5,4,Medium,Medium,Medium,Yes,Yes,Low,High,Private,Negative,No,Postgraduate,Near,Female,92.0,High
+STU1387,6,84,62,8.0,2,5,Medium,Medium,Medium,Yes,No,Medium,High,Public,Positive,No,College,Near,Female,91.0,High
+STU1273,,,82,6.6,0,1,High,Low,Medium,No,No,Low,Medium,Public,Neutral,No,,Far,Female,93.0,High
+STU1166,2,75,81,,1,5,Medium,High,Low,YES,Yes,Medium,Low,Public,Negative,No,High School,,Male,84.0,High
+STU1328,23,85,64,5.0,4,0,Low,Medium,Medium,Yes,Yes,Medium,N/A,Private,Neutral,No,College,Moderate,Female,90.0,High
+STU1182,12,78,60,8.1,3,4,High,Medium,Low,Yes,YES,High,Medium,Public,Neutral,No,High School,Near,Male,83.0,High
+STU1134,31,64,82,8.1,5,3,High,Low,Medium,Yes,No,Medium,High,Public,Neutral,No,Postgraduate,Far,Male,97.0,High
+STU1306,27,88,73,6.2,5,3,High,Medium,High,Yes,YES,Low,High,Private,Neutral,No,College,Near,Female,92.0,High
+STU1385,24,92,52,8.1,6,5,Medium,Low,Low,Yes,No,Low,Medium,Public,Negative,No,High School,Moderate,Female,92.0,High
+STU1319,24,85,91,4.4,6,3,Medium,Low,Low,Yes,Yes,High,Medium,Public,Negative,No,High School,Near,Female,96.0,High
+STU1243,34,84,53,7.9,3,1,Medium,High,Medium,Yes,No,High,Medium,Public,Positive,No,,Near,Male,97.0,High
+STU1054,35,73,96,4.5,5,4,Medium,High,High,Yes,Yes,Low,Medium,Public,Neutral,No,Postgraduate,Near,Male,100.0,High
+STU1363,30,97,63,4.2h,0,1,Medium,Medium,Medium,Yes,No,Medium,High,Public,Positive,No,College,Moderate,Female,99.0,High
+STU1050,5,65,53,9.2,2,2,Medium,Medium,High,Yes,No,Low,Medium,Public,Positive,No,College,Moderate,Female,74.0,Medium
+STU1480,37,56,,8.9,2,3,Low,Medium,Medium,Yes,Yes,High,High,Public,Neutral,No,High School,Moderate,Female,97.0,High
+STU1174,12,88,79,4.8,2,2,Medium,Medium,Medium,Yes,Yes,Medium,Low,Public,Positive,No,College,Near,Male,92.0,High
+STU1445,37,96,93,9.4,5,3,Low,Medium,Low,Yes,Yes,High,High, Pubic ,Neutral,Yes,Postgraduate,Near,Male,100.0,High
+STU1189,4,58,75,8.8,2,4,Medium,Medium,Medium,Yes,Yes,Medium,Medium,Private,Positive,No,College,Near,Male,88.0,High
+STU1221,17,75,74,8.1,1,1,High,Low,High,Yes,Yes,Low,Low,Private,Positive,No,High School,Moderate,Male,90.0,High
+STU1463,20,59,99,4.7,0,2,High,Medium,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,Postgraduate,Near,Female,96.0,HIGH
+STU1187,17,59,65,7.5,2,4,Medium,Medium,High,Yes,Yes,Medium,Medium,public,Negative,No,High School,Near,Female,88.0,High
+STU1475,6,59,,7.3,3,0,Medium,Low,High,Yes,No,High,Low,Public,Positive,No,High School,Near,Female,82.0,High
+STU1169,27,65,77,8.7,0,4,High,Low,High,Yes,No,High,High,Public,Positive,No,High School,Near,Female,86.0,High
+STU1058,32,68,79,,4,5,Medium,Medium,Medium,No,Yes,Low,High,Public,Positive,Yes,High School,Far,Male,100.0,High
+STU1474,17,62,93,,5,5,Low,Medium,High,No,No,Medium,High,Public,Positive,No,College,Near,Male,91.0,High
+STU1048,3,70,65,9.3,0,4,Medium,Medium,High,Yes,Yes,Medium,Medium,Public,Positive,No,College,Moderate,Female,81.0,High
+STU1344,20,99,61,4.2,5,0,Medium,Medium,Low,Yes,Yes,Medium,Low,Public,Negative,No,College,Far,Female,91.0,Excellent
+STU1235,26,88,-15,8.8,4,2,High,High,Low,No,Yes,Medium,Medium,Public,Neutral,No,College,Moderate,Male,100.0,High
+STU1252,18,76,87,9.9,0,4,Medium,Medium,Medium,Yes,Yes,High,Medium,Public,Neutral,No,College,Near,Male,93.0,Excellent
+STU1021,23,81,72,7.1,0,5,High,Medium,Medium,Yes,YES,,Medium,Public,Neutral,No,Postgraduate,Near,Male,89.0,High
+STU1313,21,60,83,6.0,5,0,Medium,High,Low,Yes,Yes,Low,Medium,Public,Positive,No,College,Near,Female,94.0,High
+STU1459,,58,79,7.7,1,5,Low,Medium,High,Yes,Yes,Low,High,Public,Neutral,No,College,Near,Male,89.0,High
+STU1160,3,84,47,5.3,2,1,Low,High,High,Yes,Yes,Medium,Medium,Private,Positive,No,College,Moderate,Female,72.0,Medium
+STU1276,30,64,97,9.9,6,0,Low,Medium,Medium,Yes,Yes,Medium,Low,Public,Positive,Yes,Postgraduate,Moderate,Female,100.0,High
+STU1443,36 hrs,61,59,4.0,1,1,Medium,High,Low,Yes,Yes,Medium,Medium,Public,Negative,No,Postgraduate,Moderate,Male,93.0,High
+STU1191,37,71,92,6.7,2,5,Medium,Low,Low,Yes,Yes,Medium,Medium,Private,Neutral,No,College,Near,Female,100.0,High
+STU1385,24,92,52,8.1,6,5,Medium,Low,Low,Yes,No,Low,Medium,Public,Negative,No,High School,Moderate,Female,92.0,High
+STU1293,4,72,70,4.8,5,0,High,High,Low,Yes,Yes,Low,High, Pubic ,Negative,No,College,Near,Male,77.0,Medium
+STU1413,2 hrs,68,52,6.2,6,1,Low,High,High,Yes,No,Medium,Low,Public,Neutral,No,Postgraduate,Far,Male,77.0,Med
+STU1491,13,64,47,5.6,0,5,Medium,Low,Medium,No,No,Low,Low,Public,Neutral,No,College,Near,Male,74.0,Medium
+STU1343,31,,,9.6,1,3,Low,High,Low,Yes,Yes,Low,Medium,Public,Positive,No,College,Far,Female,100.0,High
+STU1257,31,68,89,7.0,4,2,Low,Low,High,Yes,Yes,Medium,Medium,Private,Neutral,No,High School,Moderate,Male,,High
+STU1308,26,60,55,5.0,1,3,Medium,Medium,Medium,Yes,No,Medium,Medium,Public,Neutral,No,,Moderate,Male,85.0,High
+STU1149,25,82,77,4.9,2,2,Medium,Medium,High,Yes,No,Low,Medium,Private,Neutral,No,High School,Near,Male,95.0,High
+STU1130,7,77,72,4.1,5,5,Medium,Medium,Low,Y,No,Medium,High,Public,Neutral,No,High School,Far,Female,87.0,High
+STU1151,33,62,99,9.7,5,5,Medium,Low,Medium,No,Yes,High,Medium,Public,Neutral,No,Postgraduate,Moderate,Male,100.0,High
+STU1359,2,,74,7.1,4,4,Medium,Medium,Medium,Yes,Yes,Medium,High,Public,Neutral,No,High School,Near,Male,86.0,High
+STU1099,,79,66,9.9,1,0,Medium,Medium,Low,Yes,Yes,Medium,High,Public,Positive,No,High School,Near,Male,97.0,High
+STU1372,29,56,56,9.2,1,2,Low,Medium,Medium,Yes,No,Low,High,Private,Neutral,No,High School,Near,Male,92.0,High
+STU1087,8,63,,4.2,3,5,Medium,High,Low,Yes,Yes,High,Medium,Public,Neutral,No,College,Moderate,Female,78.0,Medium
+STU1458,18,87,99,5.9,3,0,Med,High,Medium,Yes,No,Low,High,Private,Negative,No,College,Near,Female,95.0,High
+STU1330,7,56,79,4.2,4,3,Medium,Low,Medium,Yes,Yes,Medium,Medium,Public,Neutral,No,College,Near,Male,80.0,High
+STU1214,13 hrs,57,67,4.5,0,1,high,Medium,High,Yes,No,Low,Medium,Private,Neutral,No,College,Near,Female,83.0,HIGH
+STU1466,20,92,62,5.1,0,2,Medium,High,Medium,Yes,No,Low,High,Private,Positive,No,High School,Far,Female,91.0,High
+STU1121,16,75,63,7.7,4,3,Low,Medium,Medium,Yes,No,Medium,High,Public,Neutral,No,College,Moderate,Female,88.0,High
+STU1020,13,93,93,7.6,5,4,Medium,High,Medium,Yes,No,Low,Medium,Public,Negative,No,Postgraduate,,Male,100.0,High
+STU1071,2,92,87,7.4,3,3,Medium,Medium,High,Yes,No,Medium,,Public,Neutral,No,Postgraduate,Moderate,Female,94.0,High
+STU1106,6,55,57,8.6,3,3,High,Medium,High,yes,Yes,High,Medium,Private,Neutral,Yes,College,Far,Female,77.0,Medium
+STU1270,20,92,61,9.2,2,1,High,Low,Medium,Yes,No,Low,Medium,Private,Neutral,No,Postgraduate,Moderate,Male,92.0,
+STU1435,37,56,81,7.2,0,0,Med,Medium,High,Yes,Yes,Low,Medium,Public,Positive,No,  ,Near,Male,95.0,High
+STU1102,38,,93,7.8,0,5,Medium,Medium,Low,Yes,Yes,Medium,Low,Public,Neutral,No,  ,Moderate,Female,100.0,High
